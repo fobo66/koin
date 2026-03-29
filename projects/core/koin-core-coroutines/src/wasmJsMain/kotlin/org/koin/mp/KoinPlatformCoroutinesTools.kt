@@ -11,7 +11,6 @@ import kotlinx.coroutines.promise
 import org.koin.core.annotation.KoinInternalApi
 import kotlin.coroutines.CoroutineContext
 
-@org.koin.core.annotation.KoinInternalApi
 actual object KoinPlatformCoroutinesTools {
     actual fun defaultCoroutineDispatcher(): CoroutineDispatcher = Dispatchers.Default
 
